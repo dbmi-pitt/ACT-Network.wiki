@@ -1,2 +1,2 @@
-* [**Data Harmonization**](https://github.com/adriantanasa/github-wiki-sidebar/wiki/Usage%3A-Tutorial-mode)
-* [**Resources by Network Role**](https://github.com/adriantanasa/github-wiki-sidebar/wiki/Installation)
+* [**ACT Website**](https://github.com/adriantanasa/github-wiki-sidebar/wiki/Usage%3A-Tutorial-mode)
+* [**ACT Jira**](https://actnetwork.atlassian.net)
