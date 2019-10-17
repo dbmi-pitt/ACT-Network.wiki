@@ -15,7 +15,7 @@
     * [Test](https://github.com/adriantanasa/github-wiki-sidebar/wiki/Usage%3A-Command-line-modifiers)
   * [**Technology Stack(s)**](https://github.com/adriantanasa/github-wiki-sidebar/wiki/Installation)
   * [**Roadmap**](https://github.com/adriantanasa/github-wiki-sidebar/wiki/Roadmap)
-  * [**Meetings, Training  and Demonstration**](https://github.com/dbmi-pitt/ACT-Network/wiki/Training-and-Demonstration-Resources)
+  * [**Meetings, Training  and Demonstration Resources**](https://github.com/dbmi-pitt/ACT-Network/wiki/Training-and-Demonstration-Resources)
   * [**Contacts & Mailing Lists**](https://github.com/adriantanasa/github-wiki-sidebar/wiki/Usage)
    
 
