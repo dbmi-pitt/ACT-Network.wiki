@@ -16,7 +16,7 @@
   * [Technology Stacks](https://github.com/adriantanasa/github-wiki-sidebar/wiki/Installation)
   * [Roadmap](https://github.com/adriantanasa/github-wiki-sidebar/wiki/Roadmap)
   * [Meetings](https://github.com/adriantanasa/github-wiki-sidebar/wiki/Roadmap)
-  * [Training and Demonstration Resources](https://github.com/adriantanasa/github-wiki-sidebar/wiki/Roadmap)
+  * [Training and Demonstration Resources](https://github.com/dbmi-pitt/ACT-Network/wiki/Training-and-Demonstration-Resources)
   * [Mailing Lists](https://github.com/adriantanasa/github-wiki-sidebar/wiki/Home)
     * [acttecdh](https://github.com/adriantanasa/github-wiki-sidebar/wiki/Usage%3A-Tutorial-mode)
     * [datastewards](https://github.com/adriantanasa/github-wiki-sidebar/wiki/Usage%3A-Tutorial-mode)
