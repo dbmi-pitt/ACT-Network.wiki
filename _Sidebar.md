@@ -13,17 +13,10 @@
     * [Production](https://github.com/adriantanasa/github-wiki-sidebar/wiki/Usage%3A-Tutorial-mode)
     * [Stage](https://github.com/adriantanasa/github-wiki-sidebar/wiki/Usage%3A-Init-mode)
     * [Test](https://github.com/adriantanasa/github-wiki-sidebar/wiki/Usage%3A-Command-line-modifiers)
-  * [**Technology Stacks**](https://github.com/adriantanasa/github-wiki-sidebar/wiki/Installation)
+  * [**Technology Stack(s)**](https://github.com/adriantanasa/github-wiki-sidebar/wiki/Installation)
   * [**Roadmap**](https://github.com/adriantanasa/github-wiki-sidebar/wiki/Roadmap)
-  * [**Meetings**](https://github.com/adriantanasa/github-wiki-sidebar/wiki/Roadmap)
-  * [**Training and Demonstration Resources**](https://github.com/dbmi-pitt/ACT-Network/wiki/Training-and-Demonstration-Resources)
-  * [**Mailing Lists**](https://github.com/adriantanasa/github-wiki-sidebar/wiki/Home)
-    * [acttecdh](https://github.com/adriantanasa/github-wiki-sidebar/wiki/Usage%3A-Tutorial-mode)
-    * [datastewards](https://github.com/adriantanasa/github-wiki-sidebar/wiki/Usage%3A-Tutorial-mode)
-  * [**Contacts**](https://github.com/adriantanasa/github-wiki-sidebar/wiki/Usage)
-    * [National Project Manager](https://github.com/adriantanasa/github-wiki-sidebar/wiki/Usage%3A-Tutorial-mode)
-    * [SHRINE](https://github.com/adriantanasa/github-wiki-sidebar/wiki/Usage%3A-Init-mode)
-    * [i2b2](https://github.com/adriantanasa/github-wiki-sidebar/wiki/Usage%3A-Command-line-modifiers)
-    * [ACT Ontology](https://github.com/adriantanasa/github-wiki-sidebar/wiki/Usage%3A-Command-line-modifiers)
+  * [**Meetings, Training  and Demonstration**](https://github.com/dbmi-pitt/ACT-Network/wiki/Training-and-Demonstration-Resources)
+  * [**Contacts & Mailing Lists**](https://github.com/adriantanasa/github-wiki-sidebar/wiki/Usage)
+   
 
 
