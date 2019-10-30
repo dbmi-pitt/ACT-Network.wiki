@@ -3,6 +3,8 @@ Welcome to the ACT-Network wiki! Place Holder for new wiki
   * [**WorkGroups**](https://github.com/adriantanasa/github-wiki-sidebar/wiki/Installation)
     * [Data Harmonization](https://github.com/adriantanasa/github-wiki-sidebar/wiki/Usage%3A-Tutorial-mode)
     * [Regulatory](https://github.com/adriantanasa/github-wiki-sidebar/wiki/Usage%3A-Init-mode)
+    * [Technology](https://github.com/adriantanasa/github-wiki-sidebar/wiki/Usage%3A-Init-mode)
+    * [Governance](https://github.com/adriantanasa/github-wiki-sidebar/wiki/Usage%3A-Init-mode)
     * [Dissemination](https://github.com/adriantanasa/github-wiki-sidebar/wiki/Usage%3A-Command-line-modifiers)
   * [**Resources by (Network Role)**](https://github.com/adriantanasa/github-wiki-sidebar/wiki/Installation)
     * [Project Managers](https://github.com/adriantanasa/github-wiki-sidebar/wiki/Usage%3A-Tutorial-mode)
