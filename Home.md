@@ -1,4 +1,7 @@
 Welcome to the ACT-Network wiki! Place Holder for new wiki
+
+Maybe  a walkthrough of onboarding step by step would be cool some images of the jira....
+
 * [**Paige's Home**](https://github.com/adriantanasa/github-wiki-sidebar/wiki/Home)
   * [**WorkGroups**](https://github.com/adriantanasa/github-wiki-sidebar/wiki/Installation)
     * [Data Harmonization](https://github.com/adriantanasa/github-wiki-sidebar/wiki/Usage%3A-Tutorial-mode)
