@@ -37,13 +37,15 @@ Welcome to the ACT-Network wiki!
   * [**Roadmap**](https://github.com/adriantanasa/github-wiki-sidebar/wiki/Roadmap)
   * [**Meetings**](https://github.com/adriantanasa/github-wiki-sidebar/wiki/Roadmap)
   * [**Training and Demonstration Resources**](https://github.com/dbmi-pitt/ACT-Network/wiki/Training-and-Demonstration-Resources)
-  * [**Mailing Lists**](https://github.com/adriantanasa/github-wiki-sidebar/wiki/Home)
+* [**Mailing Lists**](https://github.com/adriantanasa/github-wiki-sidebar/wiki/Home)
     * [acttecdh](https://github.com/adriantanasa/github-wiki-sidebar/wiki/Usage%3A-Tutorial-mode)
     * [datastewards](https://github.com/adriantanasa/github-wiki-sidebar/wiki/Usage%3A-Tutorial-mode)
-  * [**Contacts**](https://github.com/adriantanasa/github-wiki-sidebar/wiki/Usage)
+* [**Contacts**](https://github.com/adriantanasa/github-wiki-sidebar/wiki/Usage)
     * [National Project Manager](https://github.com/adriantanasa/github-wiki-sidebar/wiki/Usage%3A-Tutorial-mode)
     * [SHRINE](https://github.com/adriantanasa/github-wiki-sidebar/wiki/Usage%3A-Init-mode)
     * [i2b2](https://github.com/adriantanasa/github-wiki-sidebar/wiki/Usage%3A-Command-line-modifiers)
     * [ACT Ontology](https://github.com/adriantanasa/github-wiki-sidebar/wiki/Usage%3A-Command-line-modifiers)
-
+* [**Knowledge Sharing**](https://github.com/adriantanasa/github-wiki-sidebar/wiki/Usage)
+* [**Help**](https://github.com/adriantanasa/github-wiki-sidebar/wiki/Usage)
+* [**Search**](https://github.com/adriantanasa/github-wiki-sidebar/wiki/Usage)
 
