@@ -2,7 +2,7 @@
 * [**ACT Site Map**](https://www.actnetwork.us/Global/FileLib/PDFs/ACT_Geographic_Map.pdf)
 * [**Data Coverage Survey**](https://www.actnetwork.us/Global/FileLib/PDFs/ACT_Data_Coverage_Survey.pdf)
 * [**Local Site Contacts**](https://www.actnetwork.us/national/act-local-landing-pages-46EU-1434P4.html)
-* [**ACT i2b2 Wiki**]()
+* [**ACT i2b2 Wiki**](https://community.i2b2.org/wiki/display/ACT/Accrual+to+Clinical+Trials+i2b2+Community+Wiki)
 * [**ACT Ontology**](https://www.actnetwork.us/Global/FileLib/PDFs/ACT_ONTOLOGY_V2.0.1_final.pdf)
 * [**About SHRINE**](https://www.actnetwork.us/Global/FileLib/PDFs/SHRINE_2_0_update_summary.pdf)
 * [**About i2b2**]()
