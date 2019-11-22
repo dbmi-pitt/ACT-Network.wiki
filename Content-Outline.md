@@ -1,6 +1,6 @@
 Welcome to the ACT-Network wiki! 
 * [**Home**](https://github.com/adriantanasa/github-wiki-sidebar/wiki/Home)
-* [**Resources by (Network Role)**](https://github.com/adriantanasa/github-wiki-sidebar/wiki/Installation)
+* [**Resources by Role**](https://github.com/adriantanasa/github-wiki-sidebar/wiki/Installation)
     * [Project Managers](https://github.com/adriantanasa/github-wiki-sidebar/wiki/Usage%3A-Tutorial-mode)
     * [Data Stewards and Facilitators](https://github.com/adriantanasa/github-wiki-sidebar/wiki/Usage%3A-Tutorial-mode)
     * [Regulatory](https://github.com/adriantanasa/github-wiki-sidebar/wiki/Usage%3A-Init-mode)
@@ -13,7 +13,7 @@ Welcome to the ACT-Network wiki!
       * [Data Quality / Data Characterization](https://github.com/adriantanasa/github-wiki-sidebar/wiki/Usage%3A-Command-line-modifiers)
         * [Documentation](https://github.com/adriantanasa/github-wiki-sidebar/wiki/Usage%3A-Command-line-modifiers)
         * [Tools](https://github.com/adriantanasa/github-wiki-sidebar/wiki/Usage%3A-Command-line-modifiers)
-  * [**Networks**](https://github.com/adriantanasa/github-wiki-sidebar/wiki/Usage)
+ * [**Networks**](https://github.com/adriantanasa/github-wiki-sidebar/wiki/Usage)
     * [Production](https://github.com/adriantanasa/github-wiki-sidebar/wiki/Usage%3A-Tutorial-mode)
     * [Stage](https://github.com/adriantanasa/github-wiki-sidebar/wiki/Usage%3A-Init-mode)
     * [Test](https://github.com/adriantanasa/github-wiki-sidebar/wiki/Usage%3A-Command-line-modifiers)
