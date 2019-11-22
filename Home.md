@@ -1,5 +1,5 @@
 Welcome to the ACT-Network wiki! 
-* [**ACT Informational Links**](https://github.com/adriantanasa/github-wiki-sidebar/wiki/Home)
+* [**ACT Informational Links**](https://github.com/dbmi-pitt/ACT-Network/wiki/ACT-Informational-Links)
 * [**Resources by Role**](https://github.com/adriantanasa/github-wiki-sidebar/wiki/Installation)
     * [Project Managers](https://github.com/adriantanasa/github-wiki-sidebar/wiki/Usage%3A-Tutorial-mode)
     * [Data Stewards and Facilitators](https://github.com/adriantanasa/github-wiki-sidebar/wiki/Usage%3A-Tutorial-mode)
