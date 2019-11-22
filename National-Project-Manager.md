@@ -1,3 +1,3 @@
-**National Project Manager-** Elaina Sendro
+**National Project Manager:** Elaina Sendro
 
-Contact: <esendro@chartis.com>
+**Contact:** <esendro@chartis.com>
