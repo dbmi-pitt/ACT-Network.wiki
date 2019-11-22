@@ -35,7 +35,6 @@ Welcome to the ACT-Network wiki!
     * [Governance](https://github.com/adriantanasa/github-wiki-sidebar/wiki/Usage%3A-Init-mode)
     * [Dissemination](https://github.com/adriantanasa/github-wiki-sidebar/wiki/Usage%3A-Command-line-modifiers)
   * [**Roadmap**](https://github.com/adriantanasa/github-wiki-sidebar/wiki/Roadmap)
-  * [**Meetings**](https://github.com/adriantanasa/github-wiki-sidebar/wiki/Roadmap)
   * [**Training and Demonstration Resources**](https://github.com/dbmi-pitt/ACT-Network/wiki/Training-and-Demonstration-Resources)
 * [**Mailing Lists**](https://github.com/adriantanasa/github-wiki-sidebar/wiki/Home)
     * [acttecdh](https://github.com/adriantanasa/github-wiki-sidebar/wiki/Usage%3A-Tutorial-mode)
