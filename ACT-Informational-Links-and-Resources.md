@@ -2,8 +2,9 @@
 - ACT Informational Webinars
 - ACT Site Information
 - ACT Data Coverage
+- i2b2 ACT Wiki
+- ACT Ontology
 - About SHRINE
 - About i2b2
-- i2b2 ACT Wiki
 - Google Drive
 - Need Help?
