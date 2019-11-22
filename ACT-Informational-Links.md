@@ -5,7 +5,7 @@
 * [**ACT i2b2 Wiki**](https://community.i2b2.org/wiki/display/ACT/Accrual+to+Clinical+Trials+i2b2+Community+Wiki)
 * [**ACT Ontology**](https://www.actnetwork.us/Global/FileLib/PDFs/ACT_ONTOLOGY_V2.0.1_final.pdf)
 * [**About SHRINE**](https://catalyst.harvard.edu/services/shrine/)
-* [**SHRINE 2.0 Summary**](https://www.actnetwork.us/Global/FileLib/PDFs/SHRINE_2_0_update_summary.pdf)
+    * [SHRINE 2.0 Summary](https://www.actnetwork.us/Global/FileLib/PDFs/SHRINE_2_0_update_summary.pdf)
 * [**About i2b2**]()
 * [**Google Drive**]()
 * [**Need Help?**]()
