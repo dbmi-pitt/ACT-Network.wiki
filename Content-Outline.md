@@ -1,5 +1,5 @@
 Welcome to the ACT-Network wiki! 
-* [**Home**](https://github.com/adriantanasa/github-wiki-sidebar/wiki/Home)
+* [**ACT Informational Links**](https://github.com/adriantanasa/github-wiki-sidebar/wiki/Home)
 * [**Resources by Role**](https://github.com/adriantanasa/github-wiki-sidebar/wiki/Installation)
     * [Project Managers](https://github.com/adriantanasa/github-wiki-sidebar/wiki/Usage%3A-Tutorial-mode)
     * [Data Stewards and Facilitators](https://github.com/adriantanasa/github-wiki-sidebar/wiki/Usage%3A-Tutorial-mode)
@@ -28,7 +28,7 @@ Welcome to the ACT-Network wiki!
          * [Upgrades](https://github.com/adriantanasa/github-wiki-sidebar/wiki/Usage%3A-Command-line-modifiers)
          * [Misc.](https://github.com/adriantanasa/github-wiki-sidebar/wiki/Usage%3A-Command-line-modifiers)
       * [Tools](https://github.com/adriantanasa/github-wiki-sidebar/wiki/Usage%3A-Tutorial-mode)
-  * [**WorkGroups**](https://github.com/adriantanasa/github-wiki-sidebar/wiki/Installation)
+  * [**Work Groups**](https://github.com/adriantanasa/github-wiki-sidebar/wiki/Installation)
     * [Data Harmonization](https://github.com/adriantanasa/github-wiki-sidebar/wiki/Usage%3A-Tutorial-mode)
     * [Regulatory](https://github.com/adriantanasa/github-wiki-sidebar/wiki/Usage%3A-Init-mode)
     * [Technology](https://github.com/adriantanasa/github-wiki-sidebar/wiki/Usage%3A-Init-mode)
