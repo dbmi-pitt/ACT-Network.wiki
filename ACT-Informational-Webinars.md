@@ -1,0 +1,5 @@
+* [**ACT Network Vimeo Page**](https://vimeo.com/actnetwork)
+* [**Informational Webinar Session 1 (June 2018)**](https://www.youtube.com/watch?v=NMJG9_Vi0PE&feature=youtu.be)
+* [**Informational Webinar Session 2 (July 2018)**](​https://www.youtube.com/watch?v=OtX7ECRW_VY&feature=youtu.be)
+* [**End of Year Webinar (December 2018)**](https://www.youtube.com/watch?v=UKMIQyYRl_w&feature=youtu.be)
+* [**ACT Information Session (October 2019)**](https://vimeo.com/373214480)
