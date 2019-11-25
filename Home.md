@@ -14,7 +14,6 @@ Welcome to the ACT-Network wiki!
           * [Installations](https://github.com/adriantanasa/github-wiki-sidebar/wiki/Usage%3A-Init-mode)
           * [Upgrades](https://github.com/adriantanasa/github-wiki-sidebar/wiki/Usage%3A-Command-line-modifiers)
         * [Tools](https://github.com/adriantanasa/github-wiki-sidebar/wiki/Usage%3A-Tutorial-mode)
-    * [Data Stewards](https://github.com/adriantanasa/github-wiki-sidebar/wiki/Usage%3A-Command-line-modifiers)
     * [Data Curator](https://github.com/adriantanasa/github-wiki-sidebar/wiki/Usage%3A-Command-line-modifiers)
       * [Ontology](https://github.com/adriantanasa/github-wiki-sidebar/wiki/Usage%3A-Command-line-modifiers)
       * [ETL](https://github.com/adriantanasa/github-wiki-sidebar/wiki/Usage%3A-Command-line-modifiers)
