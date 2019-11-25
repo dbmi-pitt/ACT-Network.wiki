@@ -1,6 +1,6 @@
 ### **ACT Usage Metrics**
 
-The monthly ACT Metrics collection survey is on RedCap: ​https://www.ctsiredcap.pitt.edu/redcap/surveys/?s=JPTYEE8AEP
+The monthly ACT Metrics collection survey is on [RedCap](www.ctsiredcap.pitt.edu/redcap/surveys/?s=JPTYEE8AEP).
 
 **Who completes the survey?** Sites live with end users. Sites must complete the survey even if their number have not changed from the previous month.
 
