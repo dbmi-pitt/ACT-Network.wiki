@@ -5,7 +5,7 @@ Welcome to the ACT-Network wiki!
     * [Data Stewards and Facilitators](https://github.com/adriantanasa/github-wiki-sidebar/wiki/Usage%3A-Tutorial-mode)
     * [Regulatory](https://github.com/adriantanasa/github-wiki-sidebar/wiki/Usage%3A-Init-mode)
     * [System Administrators](https://github.com/adriantanasa/github-wiki-sidebar/wiki/Usage%3A-Command-line-modifiers)
-      * [**Technology Stacks**](https://github.com/adriantanasa/github-wiki-sidebar/wiki/Installation)
+      * [Technology Stacks](https://github.com/adriantanasa/github-wiki-sidebar/wiki/Installation)
         * [SHRINE](https://github.com/adriantanasa/github-wiki-sidebar/wiki/Usage%3A-Tutorial-mode)
         * [i2b2](https://github.com/adriantanasa/github-wiki-sidebar/wiki/Usage%3A-Init-mode)
         * [Ontology](https://github.com/adriantanasa/github-wiki-sidebar/wiki/Usage%3A-Command-line-modifiers)
