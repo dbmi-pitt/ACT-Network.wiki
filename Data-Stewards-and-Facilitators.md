@@ -1,4 +1,4 @@
-**ACT Usage Metrics**
+### **ACT Usage Metrics**
 
 The monthly ACT Metrics collection survey is on RedCap: ​https://www.ctsiredcap.pitt.edu/redcap/surveys/?s=JPTYEE8AEP
 
@@ -12,18 +12,18 @@ The monthly ACT Metrics collection survey is on RedCap: ​https://www.ctsiredca
 
 ***
 
-**Data Steward Training**
+### **Data Steward Training**
 
 The data steward training videos and slides can be found here.
 
 ***
 
-**Meetings**
+### **Meetings**
 
 The audio from the data steward meeting held on November 14th, 2019 can be found here. 
 
 ***
 
-**Communications**
+### **Communications**
 
 We will use the distribution list ACTfacilitatorsDS for all necessary communications. Information about the mailing list and instructions on how to join can be found here.
