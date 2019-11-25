@@ -25,7 +25,7 @@ Welcome to the ACT-Network wiki!
     * [Stage](https://github.com/adriantanasa/github-wiki-sidebar/wiki/Usage%3A-Init-mode)
     * [Test](https://github.com/adriantanasa/github-wiki-sidebar/wiki/Usage%3A-Command-line-modifiers)
     * [Onboarding Sites](https://github.com/adriantanasa/github-wiki-sidebar/wiki/Usage%3A-Command-line-modifiers)
-  * [**Work Groups**](https://github.com/adriantanasa/github-wiki-sidebar/wiki/Installation)
+  * **Work Groups**
     * [Data Harmonization](https://github.com/adriantanasa/github-wiki-sidebar/wiki/Usage%3A-Tutorial-mode)
     * [Regulatory](https://github.com/adriantanasa/github-wiki-sidebar/wiki/Usage%3A-Init-mode)
     * [Technology](https://github.com/adriantanasa/github-wiki-sidebar/wiki/Usage%3A-Init-mode)
