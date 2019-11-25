@@ -10,11 +10,20 @@ The monthly ACT Metrics collection survey is on RedCap: ​https://www.ctsiredca
 
 **How is this information used?** Data collected is used for executive committee and NCATS reporting purposes, but we are evaluating how best to share this information back to participating ACT sites.
 
+***
+
 **Data Steward Training**
+
 The data steward training videos and slides can be found here.
 
+***
+
 **Meetings**
+
 The audio from the data steward meeting held on November 14th, 2019 can be found here. 
 
+***
+
 **Communications**
+
 We will use the distribution list ACTfacilitatorsDS for all necessary communications. Information about the mailing list and instructions on how to join can be found here.
