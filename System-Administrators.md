@@ -1,4 +1,4 @@
-### ## **Current Software Versions**
+### **Current Software Versions**
 **i2b2 Version:** 1.7.11 
 
 **SHRINE Version:** 2.0 as of October 30, 2019 
