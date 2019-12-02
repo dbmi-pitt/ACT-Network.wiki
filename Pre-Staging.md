@@ -6,14 +6,17 @@ ACT_ONTOLOGY_2.0.1
 Information https://ncatswiki.dbmi.pitt.edu/acts/wiki/ACT%20Ontology%20Version%202.0.1 
 Installation Files https://ncatswiki.dbmi.pitt.edu/acts/attachment/wiki/ACT%20Ontology%20Version%202.0.1/ 
 Additional documentation can be found on the Data Harmonization page https://ncatswiki.dbmi.pitt.edu/acts/wiki/DataHarmonization 
-Staging Network Information 
-Hostname: shrine-act-stage.hms.harvard.edu 
-IP: 134.174.149.156 
+
+### Staging Network Information 
+**Hostname:** shrine-act-stage.hms.harvard.edu 
+**IP:** 134.174.149.156 
 Port 6443 
-Production Network Information 
-Hostname: shrine-act.hms.harvard.edu 
-IP: 134.174.149.152 
+
+### Production Network Information 
+**Hostname:** shrine-act.hms.harvard.edu 
+**IP:** 134.174.149.152 
 Port: 6443 
+
 ACT Help Desk 
 ​https://actnetwork.atlassian.net/ 
 ACT Project Management Information (timeline, Governance and Regulatory guidance, etc.) 
