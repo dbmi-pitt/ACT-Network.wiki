@@ -23,7 +23,7 @@ Port: 6443
 All resources for i2b2 and SHRINE (including installation files, upgrade files, documentation, and release notes) can be found here.
 
 # Ontology
-All ontology resources (including ontology files, ETL, documentation, and release notes) can be found here.
+All ontology resources (including ontology files, ETL, documentation, and release notes) can be found [here](https://github.com/dbmi-pitt/ACT-Network/wiki/Ontology).
 
 # ACT Project Management Information
 Project management information, including timeline, governance and regulatory guidance, and other information can be found here.
