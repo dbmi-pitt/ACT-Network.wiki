@@ -9,12 +9,16 @@ Additional documentation can be found on the Data Harmonization page https://nca
 
 ### Staging Network Information 
 **Hostname:** shrine-act-stage.hms.harvard.edu 
+
 **IP:** 134.174.149.156 
+
 Port 6443 
 
 ### Production Network Information 
 **Hostname:** shrine-act.hms.harvard.edu 
+
 **IP:** 134.174.149.152 
+
 Port: 6443 
 
 ACT Help Desk 
