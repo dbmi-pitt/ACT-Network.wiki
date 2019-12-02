@@ -20,8 +20,10 @@ ACT Common Data Model V1.5 document ACT Common Data Model version 1.5.docx
 ACT SHRINE Query Ontology document ACT SHRINE Query Ontology version ACT_SHRINE_ONTOLOGY_2018-03-20.docx
 
 ### Ontology Demo Server
-ACT ontology on i2b2 ​i2b2 Web Client 
+ACT ontology on [i2b2 Web Client ](http://dbmi-ncats-test01.dbmi.pitt.edu/webclient/)
+
 **Username:** demo 
+
 **Password:** demouser 
 
 ### Contact Information
