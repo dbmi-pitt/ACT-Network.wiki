@@ -9,8 +9,8 @@ Welcome to the ACT-Network wiki!
         * [i2b2](https://github.com/dbmi-pitt/ACT-Network/wiki/i2b2)
         * [SHRINE](https://github.com/dbmi-pitt/ACT-Network/wiki/SHRINE)
     * [Data Curator](https://github.com/adriantanasa/github-wiki-sidebar/wiki/Usage%3A-Command-line-modifiers)
-      * [Ontology](https://github.com/adriantanasa/github-wiki-sidebar/wiki/Usage%3A-Command-line-modifiers)
-      * [ETL](https://github.com/adriantanasa/github-wiki-sidebar/wiki/Usage%3A-Command-line-modifiers)
+      * [Ontology](https://github.com/dbmi-pitt/ACT-Network/wiki/Ontology)
+      * [ETL](https://github.com/dbmi-pitt/ACT-Network/wiki/ETL)
       * [Data Quality / Data Characterization](https://github.com/adriantanasa/github-wiki-sidebar/wiki/Usage%3A-Command-line-modifiers)
  * **Networks**
     * [Production](https://github.com/adriantanasa/github-wiki-sidebar/wiki/Usage%3A-Tutorial-mode)
