@@ -8,6 +8,6 @@
     * [SHRINE 2.0 Summary](https://www.actnetwork.us/Global/FileLib/PDFs/SHRINE_2_0_update_summary.pdf)
 * [**About i2b2**](https://www.i2b2.org/about/)
     * [i2b2 ACT Wiki](https://community.i2b2.org/wiki/display/ACT/Accrual+to+Clinical+Trials+i2b2+Community+Wiki)
-* [**Site Role Descriptions**](): NEED TO DO
+* [**Local Site Functions**](https://docs.google.com/spreadsheets/d/1-PkGdRpKXdT_NjzBMmUMBtD7DACM00bpgFei4c3W4GQ/edit?usp=sharing)
 * [**Need Help?**](): NEED TO DO
 
