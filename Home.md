@@ -13,9 +13,9 @@ Welcome to the ACT-Network wiki!
       * [ETL](https://github.com/dbmi-pitt/ACT-Network/wiki/ETL)
       * [Data Quality / Data Characterization](https://github.com/dbmi-pitt/ACT-Network/wiki/Data-Quality-&-Characterization)
  * **Networks**
-    * [Production](https://github.com/adriantanasa/github-wiki-sidebar/wiki/Usage%3A-Tutorial-mode)
-    * [Stage](https://github.com/adriantanasa/github-wiki-sidebar/wiki/Usage%3A-Init-mode)
-    * [Test](https://github.com/adriantanasa/github-wiki-sidebar/wiki/Usage%3A-Command-line-modifiers)
+    * [Production](https://github.com/dbmi-pitt/ACT-Network/wiki/Production-Network)
+    * [Stage](https://github.com/dbmi-pitt/ACT-Network/wiki/Staging-Network)
+    * [Test](https://github.com/dbmi-pitt/ACT-Network/wiki/Test-Network)
     * [Pre-Staging](https://github.com/dbmi-pitt/ACT-Network/wiki/Pre-Staging)
   * **Work Groups**
     * [Data Harmonization](https://github.com/adriantanasa/github-wiki-sidebar/wiki/Usage%3A-Tutorial-mode)
