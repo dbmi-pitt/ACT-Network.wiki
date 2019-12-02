@@ -1,5 +1,5 @@
 ### Current Ontology Version
-The ACT Network is currently using ACT Ontology 2.0.1.
+The ACT Network is currently using ACT Ontology 2.0.1. An overview of the changes made can be found [here](https://www.actnetwork.us/Global/FileLib/PDFs/ACT_ONTOLOGY_V2.0.1_final.pdf).
 
 ### Ontology Scripts
 ACT Ontology Modifier Removal 
