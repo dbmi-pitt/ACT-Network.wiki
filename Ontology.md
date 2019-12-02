@@ -8,6 +8,7 @@ ACT Ontology Modifier Removal
 Oracle Script to Remove Modifiers InstructionsToRemoveModifiersOracle.sql​ 
 
 ### Ontology Installation 
+All of the ontology installation files can be found in [this repository](https://github.com/pottmar/ACT-Ontology)
 
 ### Ontology Documentation
 ACT Common Data Model document ACT Common Data Model v1.3.docx 
