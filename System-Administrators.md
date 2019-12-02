@@ -9,7 +9,7 @@
 * **Technology Stacks**
     * [SHRINE]()
     * [i2b2]()
-* [**Ontology**] 
+* [**Ontology**]() 
 * [**Documentation**]
 * [**Release Notes**]
 * [**Installations**]
