@@ -15,4 +15,3 @@
 * [**Release Notes**]
 * [**Installations**]
 * [**Upgrades**]
-* [**Tools**]
