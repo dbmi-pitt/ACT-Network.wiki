@@ -27,3 +27,10 @@ All ontology resources (including ontology files, ETL, documentation, and releas
 
 # ACT Project Management Information
 Project management information, including timeline, governance and regulatory guidance, and other information can be found here.
+
+# Resources
+## ACT Onboarding JIRA
+
+## Trainings and Demonstrations
+
+## Help
