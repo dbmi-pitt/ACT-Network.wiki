@@ -15,6 +15,7 @@ All of the ontology installation files can be found in [this repository](https:/
 * [ACT ETL Quick Reference](https://github.com/pottmar/Ontology-Documents/blob/master/ACT%20i2b2%20ETL%20Quick%20Reference%20version%20ACT_SHRINE_ONTOLOGY_2018-0611.docx)
 
 ### Data Harmonization
+Outputs and work products from the Data Harmonization Workgroup can be found [here](https://github.com/dbmi-pitt/ACT-Network/wiki/Data-Harmonization-Workgroup).
 
 ### Ontology Archive
 ACT Common Data Model document ACT Common Data Model v1.3.docx 
