@@ -11,7 +11,7 @@ Welcome to the ACT-Network wiki!
     * [Data Curator](https://github.com/adriantanasa/github-wiki-sidebar/wiki/Usage%3A-Command-line-modifiers)
       * [Ontology](https://github.com/dbmi-pitt/ACT-Network/wiki/Ontology)
       * [ETL](https://github.com/dbmi-pitt/ACT-Network/wiki/ETL)
-      * [Data Quality / Data Characterization](https://github.com/adriantanasa/github-wiki-sidebar/wiki/Usage%3A-Command-line-modifiers)
+      * [Data Quality / Data Characterization](https://github.com/dbmi-pitt/ACT-Network/wiki/Data-Quality-&-Characterization)
  * **Networks**
     * [Production](https://github.com/adriantanasa/github-wiki-sidebar/wiki/Usage%3A-Tutorial-mode)
     * [Stage](https://github.com/adriantanasa/github-wiki-sidebar/wiki/Usage%3A-Init-mode)
