@@ -8,7 +8,9 @@
 
 ## Staging Network Information 
 **Hostname:** shrine-act-stage.hms.harvard.edu 
-**IP:** 134.174.149.156 
+
+**IP:** 134.174.149.156
+ 
 Port 6443 
 
 ## Technology Stacks 
