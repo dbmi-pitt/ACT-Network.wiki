@@ -33,5 +33,6 @@ Project management information, including timeline, governance and regulatory gu
 The [ACT On Boarding JIRA page](https://actnetwork.atlassian.net/projects/AOB/summary) is used to track sites' progress through the various onboarding tasks. Sites are asked to update their progress on a bi-weekly basis through either updating the task information or commenting on the task items.  
 
 ## Trainings and Demonstrations
+The trainings and demonstrations page can be found [here](https://github.com/dbmi-pitt/ACT-Network/wiki/Training-and-Demonstration-Resources).
 
 ## Help
