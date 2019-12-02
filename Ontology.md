@@ -12,8 +12,8 @@ All of the ontology installation files can be found in [this repository](https:/
 
 ### Current Ontology Documentation
 * [​ACT Common Data Model ACT Common Data Model V1.7](https://github.com/pottmar/Ontology-Documents/blob/master/ACT%20Common%20Data%20Model%20version%201.7.docx)
-* [​ACT SHRINE Query Ontology Specification ACT SHRINE Query Ontology Specification]() 
-* [ACT ETL Quick Reference]()
+* [​ACT SHRINE Query Ontology Specification ACT SHRINE Query Ontology Specification](https://github.com/pottmar/Ontology-Documents/blob/master/ACT%20SHRINE%20Query%20Ontology%20Specification%20v1.7.docx) 
+* [ACT ETL Quick Reference](https://github.com/pottmar/Ontology-Documents/blob/master/ACT%20i2b2%20ETL%20Quick%20Reference%20version%20ACT_SHRINE_ONTOLOGY_2018-0611.docx)
 
 ### Ontology Archive
 ACT Common Data Model document ACT Common Data Model v1.3.docx 
