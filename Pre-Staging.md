@@ -20,4 +20,4 @@ Port 6443
 Port: 6443 
 
 # ACT Project Management Information
-Project management information, including timeline, governance and regulatory guidance, and other information can be found here(​https://drive.google.com/drive/folders/1eYxxGvaNoJe51jTmlQzQnb-17stqBbuu?usp=sharing).
+Project management information, including timeline, governance and regulatory guidance, and other information can be found [here](​https://drive.google.com/drive/folders/1eYxxGvaNoJe51jTmlQzQnb-17stqBbuu?usp=sharing)
