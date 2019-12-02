@@ -8,7 +8,7 @@ Welcome to the ACT-Network wiki!
       * [Technology Stacks](https://github.com/dbmi-pitt/ACT-Network/wiki/System-Administrators#technology-stacks)
         * [i2b2](https://github.com/dbmi-pitt/ACT-Network/wiki/i2b2)
         * [SHRINE](https://github.com/dbmi-pitt/ACT-Network/wiki/SHRINE)
-    * [Data Curator](https://github.com/adriantanasa/github-wiki-sidebar/wiki/Usage%3A-Command-line-modifiers)
+    * [Data Curators](https://github.com/adriantanasa/github-wiki-sidebar/wiki/Usage%3A-Command-line-modifiers)
       * [Ontology](https://github.com/dbmi-pitt/ACT-Network/wiki/Ontology)
       * [ETL](https://github.com/dbmi-pitt/ACT-Network/wiki/ETL)
       * [Data Quality / Data Characterization](https://github.com/dbmi-pitt/ACT-Network/wiki/Data-Quality-&-Characterization)
