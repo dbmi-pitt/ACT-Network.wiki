@@ -14,7 +14,7 @@ The monthly ACT Metrics collection survey is on [RedCap](https://www.ctsiredcap.
 
 ### **Data Steward Training**
 
-The data steward training videos and slides can be found [here])("C:\Users\pottmar\Downloads\ACT_DS_Training_2018.pdf").
+The data steward training videos and slides can be found [here])(C:\Users\pottmar\Downloads\ACT_DS_Training_2018.pdf).
 
 ***
 
