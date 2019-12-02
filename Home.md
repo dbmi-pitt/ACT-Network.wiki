@@ -5,8 +5,8 @@ Welcome to the ACT-Network wiki!
     * [Data Stewards and Facilitators](https://github.com/dbmi-pitt/ACT-Network/wiki/Data-Stewards-and-Facilitators)
     * [Regulatory/Governance](https://github.com/dbmi-pitt/ACT-Network/wiki/Regulatory)
     * [System Administrators](https://github.com/dbmi-pitt/ACT-Network/wiki/System-Administrators)
-      * [Technology Stacks](https://github.com/adriantanasa/github-wiki-sidebar/wiki/Installation)
-        * [i2b2]()
+      * **Technology Stacks**
+        * [i2b2](https://github.com/dbmi-pitt/ACT-Network/wiki/i2b2)
         * [SHRINE]()
     * [Data Curator](https://github.com/adriantanasa/github-wiki-sidebar/wiki/Usage%3A-Command-line-modifiers)
       * [Ontology](https://github.com/adriantanasa/github-wiki-sidebar/wiki/Usage%3A-Command-line-modifiers)
