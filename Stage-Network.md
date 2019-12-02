@@ -14,8 +14,10 @@
 Port 6443 
 
 ## Technology Stacks 
+These pages contain all available resources for [i2b2](https://github.com/dbmi-pitt/ACT-Network/wiki/i2b2) and [SHRINE](https://github.com/dbmi-pitt/ACT-Network/wiki/SHRINE). This includes installation files, upgrade files, documentation, and release notes.
 
 ## Ontology
+All ontology resources (including ontology files, ETL, documentation, and release notes) for ontology V2.0.1 can be found [here](https://github.com/dbmi-pitt/ACT-Network/wiki/Ontology).
 
 ## Data Steward
 
