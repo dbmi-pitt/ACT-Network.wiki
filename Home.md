@@ -3,7 +3,7 @@ Welcome to the ACT-Network wiki!
 * **Resources by Network Role**
     * [Project Managers](https://github.com/dbmi-pitt/ACT-Network/wiki/Project-Managers)
     * [Data Stewards and Facilitators](https://github.com/dbmi-pitt/ACT-Network/wiki/Data-Stewards-and-Facilitators)
-    * [Regulatory](https://github.com/dbmi-pitt/ACT-Network/wiki/Regulatory)
+    * [Regulatory/Governance](https://github.com/dbmi-pitt/ACT-Network/wiki/Regulatory)
     * [System Administrators](https://github.com/adriantanasa/github-wiki-sidebar/wiki/Usage%3A-Command-line-modifiers)
       * [Technology Stacks](https://github.com/adriantanasa/github-wiki-sidebar/wiki/Installation)
     * [Data Curator](https://github.com/adriantanasa/github-wiki-sidebar/wiki/Usage%3A-Command-line-modifiers)
