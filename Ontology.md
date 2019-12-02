@@ -33,4 +33,4 @@ ACT ontology on [i2b2 Web Client ](http://dbmi-ncats-test01.dbmi.pitt.edu/webcli
 **Password:** demouser 
 
 ## Contact Information
-For additional information, please contact Michele Morris, <mim18@pitt.edu>
+For additional information, please contact Michele Morris at <mim18@pitt.edu>.
