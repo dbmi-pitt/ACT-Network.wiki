@@ -29,7 +29,8 @@ All ontology resources (including ontology files, ETL, documentation, and releas
 Project management information, including timeline, governance and regulatory guidance, and other information can be found here.
 
 # Resources
-## ACT Onboarding JIRA
+## JIRA
+The [ACT On Boarding JIRA page](https://actnetwork.atlassian.net/projects/AOB/summary) is used to track sites' progress through the various onboarding tasks. Sites are asked to update their progress on a bi-weekly basis through either updating the task information or commenting on the task items.  
 
 ## Trainings and Demonstrations
 
