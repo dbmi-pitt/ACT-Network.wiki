@@ -20,7 +20,7 @@ The data steward training videos and slides can be found here.
 
 ### **Meetings**
 
-The audio from the data steward meeting held on November 14th, 2019 can be found here. 
+The audio from the data steward meeting held on November 14th, 2019 can be found [here](https://drive.google.com/open?id=16v5C0bPcB8CNqpUtQ57_CjNkvytBADVU). 
 
 ***
 
