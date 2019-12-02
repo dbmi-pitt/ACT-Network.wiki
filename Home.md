@@ -14,7 +14,7 @@ Welcome to the ACT-Network wiki!
       * [Data Quality / Data Characterization](https://github.com/dbmi-pitt/ACT-Network/wiki/Data-Quality-&-Characterization)
  * **Networks**
     * [Production](https://github.com/dbmi-pitt/ACT-Network/wiki/Production-Network)
-    * [Stage](https://github.com/dbmi-pitt/ACT-Network/wiki/Staging-Network)
+    * [Stage](https://github.com/dbmi-pitt/ACT-Network/wiki/Stage-Network)
     * [Test](https://github.com/dbmi-pitt/ACT-Network/wiki/Test-Network)
     * [Pre-Staging](https://github.com/dbmi-pitt/ACT-Network/wiki/Pre-Staging)
   * **Work Groups**
