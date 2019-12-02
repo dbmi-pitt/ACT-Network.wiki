@@ -7,8 +7,9 @@
 
 
 ## **Technology Stacks**
-[**SHRINE**]()
-[**i2b2**]()
+* [**SHRINE**]()
+
+* [**i2b2**]()
 
 * [**Ontology**]() 
 * [**Documentation**]
