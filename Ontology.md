@@ -23,7 +23,6 @@ ACT SHRINE Query Ontology document ACT SHRINE Query Ontology version ACT_SHRINE_
 ACT ontology on [i2b2 Web Client ](http://dbmi-ncats-test01.dbmi.pitt.edu/webclient/)
 
 **Username:** demo 
-
 **Password:** demouser 
 
 ### Contact Information
