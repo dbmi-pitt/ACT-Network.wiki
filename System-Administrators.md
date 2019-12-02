@@ -6,7 +6,7 @@
 **Ontology Version:** 2.0.1 as of March 27, 2019 
 
 
-* **Technology Stacks**
+## **Technology Stacks**
     * [SHRINE]()
     * [i2b2]()
 
