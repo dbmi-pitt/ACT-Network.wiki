@@ -5,7 +5,9 @@
 [**Regulatory Documentation**](https://drive.google.com/open?id=1YlMNd-7Eo2C6Ooz_bk-Avah-VJvT71FY)
 
 # ACT Governance Structure
-The ACT governance structure includes required reporting to the National Center for Advancing Translational Sciences (NCATS) through the ACT PI Group, which is made up of the four PIs listed on the NCATS grant (Steven Reis, University of Pittsburgh; Gary Firestein, UCSD; Robert Toto, UTSW; Lee Nadler, Harvard). The ACT Executive Committee reports to the ACT PI Group and provides oversight for the project. Reporting to the ACT Executive Committee are five work groups, as outlined in the figure below.
+The ACT governance structure includes required reporting to the National Center for Advancing Translational Sciences (NCATS) through the ACT PI Group, which is made up of the four PIs listed on the NCATS grant (Steven Reis, University of Pittsburgh; Gary Firestein, UCSD; Robert Toto, UTSW; Lee Nadler, Harvard). The ACT Executive Committee reports to the ACT PI Group and provides oversight for the project. Reporting to the ACT Executive Committee are five work groups, as outlined in the figure below:
+
+ACT Structure.PNG
 ## ACT Site Responsibilities
 Each ACT site is expected to adhere to the following:
  
