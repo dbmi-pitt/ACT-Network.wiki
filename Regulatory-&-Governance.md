@@ -13,7 +13,7 @@ A link to the folder containing all the regulatory documentation can be found [h
 * NCATS Non-Human Subjects Research Activity
 
 ## ACT Governance Structure
-The ACT governance structure includes required reporting to the National Center for Advancing Translational Sciences (NCATS) through the ACT PI Group, which is made up of four PIs:
+The ACT governance structure includes required reporting to the National Center for Advancing Translational Sciences (NCATS) through the ACT PI Group, which is made up of four Principal Investigators:
 * Steven Reis, University of Pittsburgh
 * Gary Firestein, UCSD
 * Robert Toto, UTSW
