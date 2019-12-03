@@ -34,7 +34,7 @@ Below are the resources for the various local ACT roles:
 * [Data Stewards and Facilitators](https://github.com/dbmi-pitt/ACT-Network/wiki/Data-Stewards-and-Facilitators)
 * [Regulatory/Governance](https://github.com/dbmi-pitt/ACT-Network/wiki/Regulatory)
 * [System Administrators](https://github.com/dbmi-pitt/ACT-Network/wiki/System-Administrators)
-* [Data Curators](https://github.com/adriantanasa/github-wiki-sidebar/wiki/Usage%3A-Command-line-modifiers)
+* [Data Curators](https://github.com/dbmi-pitt/ACT-Network/wiki/Data-Curators)
 
 ## Help
-
+There are various avenues available for sites looking to seek or provide help. An overview of these resources can be found [here](https://github.com/dbmi-pitt/ACT-Network/wiki/Help).
