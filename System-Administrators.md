@@ -8,10 +8,10 @@
 
 
 ## **Technology Stacks**
-# SHRINE
+### SHRINE
 All files related to SHRINE, including installation and upgrade files and instructions, documentation, and release notes can be found [here](https://github.com/dbmi-pitt/ACT-Network/wiki/SHRINE).
 
-# i2b2
+### i2b2
 All files related to i2b2, including installation and upgrade files and instructions, documentation, and release notes can be found [here](https://github.com/dbmi-pitt/ACT-Network/wiki/i2b2).
 
 ## **Ontology**
