@@ -29,5 +29,5 @@ Below are the resources for the various local ACT roles:
 * [Data Curators](https://github.com/dbmi-pitt/ACT-Network/wiki/Data-Curators)
 
 ## Help
-
+There are various avenues available to ask for and provide help amongst the network. These helpful resources can be found [here](https://github.com/dbmi-pitt/ACT-Network/wiki/Help).
 
