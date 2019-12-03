@@ -1,6 +1,6 @@
 Welcome to the ACT-Network wiki! 
 * [**ACT Informational Links**](https://github.com/adriantanasa/github-wiki-sidebar/wiki/Home)
-* [**Resources by Role**](https://github.com/adriantanasa/github-wiki-sidebar/wiki/Installation)
+* **Resources by Role**
     * [Project Managers](https://github.com/adriantanasa/github-wiki-sidebar/wiki/Usage%3A-Tutorial-mode)
     * [Data Stewards and Facilitators](https://github.com/adriantanasa/github-wiki-sidebar/wiki/Usage%3A-Tutorial-mode)
     * [Regulatory](https://github.com/adriantanasa/github-wiki-sidebar/wiki/Usage%3A-Init-mode)
