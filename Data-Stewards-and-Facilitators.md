@@ -15,7 +15,7 @@ The monthly ACT Metrics collection survey is on [RedCap](https://www.ctsiredcap.
 Click [here](https://www.youtube.com/watch?v=XjiX-s1MYTQ&feature=youtu.be) for the data steward training video. The accompanying slides can be found [here](https://drive.google.com/file/d/1J1dN60OEWrC_8e0e5lTTAHzk_6Ru_txU/view?usp=sharing).
 
 ## Use Cases
-Example ACT use cases can be found [here](https://github.com/dbmi-pitt/ACT-Network/wiki/i2b2)
+Example ACT use cases can be found [here](https://github.com/dbmi-pitt/ACT-Network/wiki/Use-Cases).
 
 ## Meetings
 The audio from the data steward meeting held on November 14th, 2019 can be found [here](https://drive.google.com/open?id=16v5C0bPcB8CNqpUtQ57_CjNkvytBADVU). 
