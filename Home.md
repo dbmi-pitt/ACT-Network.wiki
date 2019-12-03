@@ -1,4 +1,5 @@
-Welcome to the ACT-Network wiki! 
+Welcome to the ACT Network wiki! This page contains all the necessary information and documentation for all sites.
+
 * [**ACT Informational Links**](https://github.com/dbmi-pitt/ACT-Network/wiki/ACT-Informational-Links)
 * **Resources by Network Role**
     * [Project Managers](https://github.com/dbmi-pitt/ACT-Network/wiki/Project-Managers)
