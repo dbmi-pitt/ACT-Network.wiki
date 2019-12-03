@@ -30,7 +30,8 @@ Each ACT site is expected to adhere to the following:
 * Adhere to expected uptime policies and work through issues in a timely manner
 * Refresh data on at least a monthly basis
  
-ACT governance also outlines three standard operating procedures for ACT and ACT sites, listed below.
+ACT governance also outlines three standard operating procedures for ACT and ACT sites, listed below:
+
 **SOP 1: Adding New or Modifying Existing Data Domains.** The Data Harmonization work group defined a set of data domains (e.g. demographics, diagnoses, procedures) and standards for representing data in these domains. As ACT continues to evolve, there is the need to modify current domains and add new domains. This SOP lists the process required to suggest additions and modifications to the ACT data domains. 
  
 **SOP 2: Process for User Registration and Management.** This SOP ensures that the ACT Network is accessed only by individuals authorized by a participating ACT site. User registration and management is handled locally at each ACT site.
