@@ -36,7 +36,7 @@ AND NOT [Hemoglobin ≤10 g/dL, ALT ≥55 U/L, AST ≥48 U/L, Total bilirubin �
 or Creatinine ≥1.3 mg/dL] since 1 January 2014
 
 # Use Case 2: Hepatitis C
-Identification of subjects with early stage fibrosis secondary to Hepatitis C infection 
+Identification of subjects with early stage fibrosis secondary to Hepatitis C infection.
 ## Inclusion Criteria
 ### Diagnosis
 * Hepatitis C ICD9 code 070.54 
@@ -86,6 +86,7 @@ AND NOT [interferon order]
   
 # Use Case 4: Biliary atresia
 Rare pediatric disease use case (contributed by Ronald J. Sokol, Colorado Clinical and Translational Sciences Institute) 
+
 Proposed Clinical Trial: Clinical trial of new anti-fibrosis medication for children with biliary atresia who have undergone hepatic portoenterostomy and have evidence of portal hypertension but have not yet had liver transplant. 
 ## Inclusion criteria:
 ### Diagnosis
