@@ -1,7 +1,7 @@
 * [**Home**](https://github.com/adriantanasa/github-wiki-sidebar/wiki/Home)
 * [**Informational Links**](https://github.com/dbmi-pitt/ACT-Network/Informational-Links)
 * [**Resources by Network Role**](https://github.com/dbmi-pitt/ACT-Network/Resources-by-Role)
-  * [Project Managers](https://github.com/dbmi-pitt/ACT-Network/Project-Managers)
+  * [Project Managers](https://github.com/dbmi-pitt/ACT-Network/wiki/Project-Managers)
   * [Data Stewards](https://github.com/dbmi-pitt/ACT-Network/Data-Stewards-and-Facilitators)
   * [Regulatory/Governance](https://github.com/dbmi-pitt/ACT-Network/Regulatory-&-Governance)
   * [System Administrators](https://github.com/dbmi-pitt/ACT-Network/System-Administrators)
