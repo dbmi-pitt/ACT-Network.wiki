@@ -1,13 +1,23 @@
+# Regulatory & Governance Resources
+## Governance Documentation
+A link to the folder containing all the governance documentation can be found [here](https://drive.google.com/open?id=1X6SEb17615u5kaQv32enBwOLvIdfQz0M). This includes the following documents:
+* ACT Network Operating Procedures
+* ACT Standard Operating Procedures
+* NCATS ACT Governance 
+* ACT Terms of Query Access
 
+## Regulatory Documentation
+A link to the folder containing all the regulatory documentation can be found [here](https://drive.google.com/open?id=1YlMNd-7Eo2C6Ooz_bk-Avah-VJvT71FY). This includes the following documents:
+* NCATS ACT i2b2 SHRINE Repository Protocol
+* NCATS Regulatory Guidance Overview
+* NCATS Non-Human Subjects Research Activity
 
-[**Governance Documentation**](https://drive.google.com/open?id=1X6SEb17615u5kaQv32enBwOLvIdfQz0M)
+## ACT Governance Structure
+The ACT governance structure includes required reporting to the National Center for Advancing Translational Sciences (NCATS) through the ACT PI Group, which is made up of the four PIs listed on the NCATS grant (Steven Reis, University of Pittsburgh; Gary Firestein, UCSD; Robert Toto, UTSW; Lee Nadler, Harvard). 
 
-[**Regulatory Documentation**](https://drive.google.com/open?id=1YlMNd-7Eo2C6Ooz_bk-Avah-VJvT71FY)
+The ACT Executive Committee reports to the ACT PI Group and provides oversight for the project. Reporting to the ACT Executive Committee are five work groups, as outlined in the figure below:
 
-# ACT Governance Structure
-The ACT governance structure includes required reporting to the National Center for Advancing Translational Sciences (NCATS) through the ACT PI Group, which is made up of the four PIs listed on the NCATS grant (Steven Reis, University of Pittsburgh; Gary Firestein, UCSD; Robert Toto, UTSW; Lee Nadler, Harvard). The ACT Executive Committee reports to the ACT PI Group and provides oversight for the project. Reporting to the ACT Executive Committee are five work groups, as outlined in the figure below:
-
-ACT Structure.PNG
+![](https://github.com/dbmi-pitt/ACT-Network/blob/master/ACT%20Structure.PNG)
 ## ACT Site Responsibilities
 Each ACT site is expected to adhere to the following:
  
