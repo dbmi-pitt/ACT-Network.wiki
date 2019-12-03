@@ -1,3 +1,4 @@
+# Stage Tier Resources
 ## Current Software Versions
 **i2b2 Version:** 1.7.09c or 1.7.11 
 
@@ -25,6 +26,7 @@ Below are the resources for the various local ACT roles:
 * [Data Stewards and Facilitators](https://github.com/dbmi-pitt/ACT-Network/wiki/Data-Stewards-and-Facilitators)
 * [Regulatory/Governance](https://github.com/dbmi-pitt/ACT-Network/wiki/Regulatory)
 * [System Administrators](https://github.com/dbmi-pitt/ACT-Network/wiki/System-Administrators)
-* [Data Curators](https://github.com/adriantanasa/github-wiki-sidebar/wiki/Usage%3A-Command-line-modifiers)
+* [Data Curators](https://github.com/dbmi-pitt/ACT-Network/wiki/Data-Curators)
 
 ## Help
+There are various avenues available for sites seeking or providing help. All of these helpful resources can be found [here](https://github.com/dbmi-pitt/ACT-Network/wiki/Help).
