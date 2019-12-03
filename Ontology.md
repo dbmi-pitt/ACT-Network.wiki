@@ -27,7 +27,7 @@ ACT ontology on [i2b2 Web Client ](http://dbmi-ncats-test01.dbmi.pitt.edu/webcli
 **Password:** demouser 
 
 ## Ontology Training Material
-{i2b2 Transmart Training Program - Ontology For Beginners}(​https://www.youtube.com/watch?v=0gF2yt1NBls&feature=youtu.be) - Mike Mendis
+[i2b2 Transmart Training Program - Ontology For Beginners](​https://www.youtube.com/watch?v=0gF2yt1NBls&feature=youtu.be) - Mike Mendis
 
 ## Contact Information
 For additional information, please contact Michele Morris at <mim18@pitt.edu>.
