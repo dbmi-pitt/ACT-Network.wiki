@@ -1,4 +1,4 @@
-Newsletters
+* **ACT Monthly Newsletters**: coming soon
 
 * [**ACT Site Map**](https://www.actnetwork.us/Global/FileLib/PDFs/ACT_Geographic_Map.pdf)
 
