@@ -24,6 +24,7 @@ Clinical trial to evaluate safety and efficacy of a novel biologic in early rheu
 * Enrolled in another clinical trial 
 
 ## Pseudocode 
+```
 Age between 18 and 75 years
 AND Rheumatoid arthritis diagnosis
 AND NOT [Tuberculosis, Hepatitis B, Hepatitis C, or HIV diagnosis]
@@ -34,7 +35,7 @@ certolizumab, anakinra, rituximab, or tofacitinib orders] since 1 January 2014
 
 AND NOT [Hemoglobin ≤10 g/dL, ALT ≥55 U/L, AST ≥48 U/L, Total bilirubin ≥1.0 mg/dL, 
 or Creatinine ≥1.3 mg/dL] since 1 January 2014
-
+```
 # Use Case 2: Hepatitis C
 Identification of subjects with early stage fibrosis secondary to Hepatitis C infection.
 ## Inclusion Criteria
@@ -51,6 +52,7 @@ Identification of subjects with early stage fibrosis secondary to Hepatitis C in
 ## Exclusion Criteria
 * Prior treatment with interferon 
 ## Pseudocode 
+```
 Age between 18 and 64 years
 AND Hepatitis C (ICD9 070.54) diagnosis 
 
@@ -60,6 +62,7 @@ AND has ALT measurement
 AND has AST measurement
 
 AND NOT [interferon order]
+```
 # Use Case 3: Multiple Sclerosis
 ## Inclusion Criteria:
 ### Diagnosis
