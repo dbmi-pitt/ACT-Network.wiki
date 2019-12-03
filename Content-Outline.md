@@ -13,11 +13,11 @@ Welcome to the ACT-Network wiki!
       * [Data Quality / Data Characterization](https://github.com/adriantanasa/github-wiki-sidebar/wiki/Usage%3A-Command-line-modifiers)
         * [Documentation](https://github.com/adriantanasa/github-wiki-sidebar/wiki/Usage%3A-Command-line-modifiers)
         * [Tools](https://github.com/adriantanasa/github-wiki-sidebar/wiki/Usage%3A-Command-line-modifiers)
- * [**Networks**](https://github.com/adriantanasa/github-wiki-sidebar/wiki/Usage)
+ * **Networks**
     * [Production](https://github.com/adriantanasa/github-wiki-sidebar/wiki/Usage%3A-Tutorial-mode)
     * [Stage](https://github.com/adriantanasa/github-wiki-sidebar/wiki/Usage%3A-Init-mode)
     * [Test](https://github.com/adriantanasa/github-wiki-sidebar/wiki/Usage%3A-Command-line-modifiers)
-    * [Onboarding Sites](https://github.com/adriantanasa/github-wiki-sidebar/wiki/Usage%3A-Command-line-modifiers)
+    * [Pre-Staging](https://github.com/adriantanasa/github-wiki-sidebar/wiki/Usage%3A-Command-line-modifiers)
   * [**Technology Stacks**](https://github.com/adriantanasa/github-wiki-sidebar/wiki/Installation)
     * [SHRINE](https://github.com/adriantanasa/github-wiki-sidebar/wiki/Usage%3A-Tutorial-mode)
     * [i2b2](https://github.com/adriantanasa/github-wiki-sidebar/wiki/Usage%3A-Init-mode)
