@@ -1,5 +1,6 @@
+# System Administrator Resources
 ## **Current Software Versions**
-**i2b2 Version:** 1.7.09C or 1.7.11 
+**i2b2 Version:** 1.7.09C (Wave 1-4) or 1.7.11 (Wave 5)
 
 **SHRINE Version:** 2.0 as of October 30, 2019 
 
@@ -7,14 +8,11 @@
 
 
 ## **Technology Stacks**
-* [**SHRINE**]()
+# SHRINE
+All files related to SHRINE, including installation and upgrade files and instructions, documentation, and release notes can be found [here]().
 
-* [**i2b2**]()
+# i2b2
+All files related to i2b2, including installation and upgrade files and instructions, documentation, and release notes can be found [here]().
 
 ## **Ontology**
-Ontology files, information, and documentation can be found [here]().
-
-* [**Documentation**]
-* [**Release Notes**]
-* [**Installations**]
-* [**Upgrades**]
+All ontology files, information, and documentation can be found [here]().
