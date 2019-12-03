@@ -21,6 +21,11 @@ SOP 2: Process for User Registration and Management. This SOP ensures that the A
  
 SOP 3: Monitoring and Auditing. To ensure ACT achieves its goals and participating sites operate in accordance with ACT governance, query activity will be periodically audited by local site Data Stewards. Only authorized individuals will have access to information that can identify the user. Network usage metrics will also be collected on a regular basis, but will not include user identifying information.
 
+## HIPAA & IRB Information
+The ACT Network only shares aggregate patient counts, and never shares (or accesses) patient-level data. Each site monitors and reports on local usage of the ACT Network to ensure compliance with the ACT Data Use Agreement.
+
+Part of the ACT implementation process at each site involves applying for approval from the site’s IRB. No additional study-specific IRB approval is needed for investigators using ACT.
+
 ## Citing ACT
 Publications based on research using the ACT Network must cite the NCATS ACT grant: “This project was supported by the National Institutes of Health through grant UL1TR000005.” Publications should also cite the appropriate CTSA hub grant numbers from participating institutions. 
  
