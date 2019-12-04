@@ -17,7 +17,7 @@ Welcome to the ACT Network wiki! This page contains all the necessary informatio
     * [Production](https://github.com/dbmi-pitt/ACT-Network/wiki/Production-Network)
     * [Stage](https://github.com/dbmi-pitt/ACT-Network/wiki/Stage-Network)
     * [Test](https://github.com/dbmi-pitt/ACT-Network/wiki/Test-Network)
-    * [Pre-Staging](https://github.com/dbmi-pitt/ACT-Network/wiki/Pre-Staging)
+    * [Pre-Staging](https://github.com/dbmi-pitt/ACT-Network/wiki/Pre-Staging-Network)
   * **Work Groups**
     * [Data Harmonization](https://github.com/dbmi-pitt/ACT-Network/wiki/Data-Harmonization)
     * [Regulatory](https://github.com/dbmi-pitt/ACT-Network/wiki/Regulatory-Workgroup)
