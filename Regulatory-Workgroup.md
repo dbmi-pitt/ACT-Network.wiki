@@ -6,4 +6,4 @@ A link to the folder containing all the regulatory documentation can be found [h
 * NCATS Non-Human Subjects Research Activity
 
 ## i2b2 Plug-ins Workflows
-The next stage of the ACT Network includes locally identifying participants. A draft of this proposed workflow, steps, and associated personnel can be found [here]().
+The next stage of the ACT Network includes locally identifying participants. A draft of this proposed workflow, steps, and associated personnel can be found [here](https://github.com/dbmi-pitt/ACT-Network/blob/master/i2b2_Plugin_Workflows_Draft_v4.pdf).
