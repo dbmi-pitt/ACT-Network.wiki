@@ -19,7 +19,7 @@ Welcome to the ACT Network wiki! This page contains all the necessary informatio
     * [Test](https://github.com/dbmi-pitt/ACT-Network/wiki/Test-Network)
     * [Pre-Staging](https://github.com/dbmi-pitt/ACT-Network/wiki/Pre-Staging)
   * **Work Groups**
-    * [Data Harmonization](https://github.com/adriantanasa/github-wiki-sidebar/wiki/Usage%3A-Tutorial-mode)
+    * [Data Harmonization](https://github.com/dbmi-pitt/ACT-Network/wiki/Data-Harmonization)
     * [Regulatory](https://github.com/adriantanasa/github-wiki-sidebar/wiki/Usage%3A-Init-mode)
     * [Technology](https://github.com/adriantanasa/github-wiki-sidebar/wiki/Usage%3A-Init-mode)
     * [Governance](https://github.com/adriantanasa/github-wiki-sidebar/wiki/Usage%3A-Init-mode)
