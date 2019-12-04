@@ -36,3 +36,4 @@ The [ACT On Boarding JIRA page](https://actnetwork.atlassian.net/projects/AOB/su
 The trainings and demonstrations page can be found [here](https://github.com/dbmi-pitt/ACT-Network/wiki/Training-and-Demonstration-Resources).
 
 ### Help
+All other help resources can be found [here](https://github.com/dbmi-pitt/ACT-Network/wiki/Help).
