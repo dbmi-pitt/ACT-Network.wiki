@@ -20,9 +20,9 @@
 * [**Technology Stack(s)**](https://github.com/dbmi-pitt/ACT-Network/wiki/System-Administrators#technology-stacks)
 * [**Roadmap & Deadlines**](https://github.com/adriantanasa/github-wiki-sidebar/wiki/Roadmap)
 * [**Training and Demonstration Resources**](https://github.com/dbmi-pitt/ACT-Network/wiki/Training-and-Demonstration-Resources)
-* [**Contacts & Mailing Lists**](https://github.com/adriantanasa/github-wiki-sidebar/wiki/Usage)
+* [**Contacts & Mailing Lists**](https://github.com/dbmi-pitt/ACT-Network/wiki/Contacts-&-Mailing-Lists)
 * [**Knowledge Sharing**](https://github.com/adriantanasa/github-wiki-sidebar/wiki/Usage)
-* [**Help**](https://github.com/adriantanasa/github-wiki-sidebar/wiki/Usage)
+* [**Help**](https://github.com/dbmi-pitt/ACT-Network/wiki/Help)
    
 
 
