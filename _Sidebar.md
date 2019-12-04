@@ -7,11 +7,11 @@
   * [System Administrators](https://github.com/dbmi-pitt/ACT-Network/wiki/System-Administrators)
   * [Data Curators](https://github.com/dbmi-pitt/ACT-Network/wiki/Data-Curators)
 * **Workgroups**
-  * [Data Harmonization](https://github.com/adriantanasa/github-wiki-sidebar/wiki/Usage%3A-Tutorial-mode)
-  * [Regulatory](https://github.com/adriantanasa/github-wiki-sidebar/wiki/Usage%3A-Init-mode)
-  * [Technology](https://github.com/adriantanasa/github-wiki-sidebar/wiki/Usage%3A-Init-mode)
-  * [Governance](https://github.com/adriantanasa/github-wiki-sidebar/wiki/Usage%3A-Init-mode)
-  * [Dissemination](https://github.com/adriantanasa/github-wiki-sidebar/wiki/Usage%3A-Command-line-modifiers)
+  * [Data Harmonization](https://github.com/dbmi-pitt/ACT-Network/wiki/Data-Harmonization)
+  * [Regulatory](https://github.com/dbmi-pitt/ACT-Network/wiki/Regulatory-Workgroup)
+  * [Technology](https://github.com/dbmi-pitt/ACT-Network/wiki/Technology-Workgroup)
+  * [Governance](https://github.com/dbmi-pitt/ACT-Network/wiki/Governance-Workgroup)
+  * [Dissemination](https://github.com/dbmi-pitt/ACT-Network/wiki/Dissemination-Workgroup)
 * **Networks**
   * [Production](https://github.com/adriantanasa/github-wiki-sidebar/wiki/Usage%3A-Tutorial-mode)
   * [Stage](https://github.com/adriantanasa/github-wiki-sidebar/wiki/Usage%3A-Init-mode)
