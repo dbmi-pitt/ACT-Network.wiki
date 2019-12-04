@@ -7,3 +7,4 @@
 Click [here](https://github.com/dbmi-pitt/ACT-Network/wiki/ACT-Informational-Webinars) to navigate to all the ACT informational webinars and videos, including the ACT Vimeo page.
 
 ## Data Steward Training
+The data steward training video and accompanying slides can be found [here](https://github.com/dbmi-pitt/ACT-Network/wiki/Data-Stewards-and-Facilitators#data-steward-training).
