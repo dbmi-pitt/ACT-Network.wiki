@@ -26,10 +26,10 @@ Welcome to the ACT Network wiki! This page contains all the necessary informatio
     * [Dissemination](https://github.com/dbmi-pitt/ACT-Network/wiki/Dissemination-Workgroup)
   * **Roadmap**-coning soon
   * [**Training and Demonstration Resources**](https://github.com/dbmi-pitt/ACT-Network/wiki/Training-and-Demonstration-Resources)
-* [**Mailing Lists**](https://github.com/adriantanasa/github-wiki-sidebar/wiki/Home)
+* **Mailing Lists**
     * [Technology Listserv](https://github.com/dbmi-pitt/ACT-Network/wiki/Technology-Mailing-List)
     * [Data Steward Listserv](https://github.com/dbmi-pitt/ACT-Network/wiki/Data-Steward-Mailing-List)
-* [**Key Contacts**](https://github.com/adriantanasa/github-wiki-sidebar/wiki/Usage)
+* [**Key Contacts**](https://github.com/dbmi-pitt/ACT-Network/wiki/Key-Contacts)
 * [**Knowledge Sharing**](https://github.com/adriantanasa/github-wiki-sidebar/wiki/Usage)
 * [**Help**](https://github.com/adriantanasa/github-wiki-sidebar/wiki/Usage)
 * [**Search**](https://github.com/adriantanasa/github-wiki-sidebar/wiki/Usage)
