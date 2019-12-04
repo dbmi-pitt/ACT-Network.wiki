@@ -32,5 +32,5 @@ Welcome to the ACT Network wiki! This page contains all the necessary informatio
 * [**Key Contacts**](https://github.com/dbmi-pitt/ACT-Network/wiki/Key-Contacts)
 * **Knowledge Sharing**-coming soon
 * [**Help**](https://github.com/dbmi-pitt/ACT-Network/wiki/Help)
-* [**Search**](https://github.com/adriantanasa/github-wiki-sidebar/wiki/Usage)
+* **Search**-coming soon
 
