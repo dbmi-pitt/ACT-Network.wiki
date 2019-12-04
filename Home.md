@@ -24,7 +24,7 @@ Welcome to the ACT Network wiki! This page contains all the necessary informatio
     * [Technology](https://github.com/dbmi-pitt/ACT-Network/wiki/Technology-Workgroup)
     * [Governance](https://github.com/dbmi-pitt/ACT-Network/wiki/Governance-Workgroup)
     * [Dissemination](https://github.com/dbmi-pitt/ACT-Network/wiki/Dissemination-Workgroup)
-  * [**Roadmap**](https://github.com/adriantanasa/github-wiki-sidebar/wiki/Roadmap)
+  * **Roadmap**-coning soon
   * [**Training and Demonstration Resources**](https://github.com/dbmi-pitt/ACT-Network/wiki/Training-and-Demonstration-Resources)
 * [**Mailing Lists**](https://github.com/adriantanasa/github-wiki-sidebar/wiki/Home)
     * [Technology Listserv](https://github.com/dbmi-pitt/ACT-Network/wiki/Technology-Mailing-List)
