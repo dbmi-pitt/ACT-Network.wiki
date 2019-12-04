@@ -6,7 +6,7 @@ Some versions of SHRINE and i2b2 are not compatible. Click [here](https://open.m
 ## SHRINE Webclient Help Link
 Did you know that you can customize the "Help" link in your local SHRINE webclient? 
 
-If your sites has a co-branded ACT website (those of you who have launched ACT to local end users), we recommend you link to it in SHRINE. It may be helpful to end users if you point them to the "Technical Resources" page where they can find information on version updates and the data characterization summary. The link to this page on the national website is found [here](https://www.actnetwork.us/national/tech-resources-46EU-1429JJ.html) for reference. An instruction sheet for making this customization can be found [here]().
+If your sites has a co-branded ACT website (those of you who have launched ACT to local end users), we recommend you link to it in SHRINE. It may be helpful to end users if you point them to the "Technical Resources" page where they can find information on version updates and the data characterization summary. The link to this page on the national website is found [here](https://www.actnetwork.us/national/tech-resources-46EU-1429JJ.html) for reference. An instruction sheet for making this customization can be found [here](https://github.com/dbmi-pitt/ACT-Network/blob/master/SHRINE%20WC%20-%20Changing%20Help%20Links.pdf).
 
 ## Upgrading to SHRINE 2.0.0
 Please click [here](https://open.med.harvard.edu/wiki/pages/viewpage.action?pageId=71434469) for files and instructions on how to upgrade to SHRINE 2.0.0. This guide assumes that i2b2 version 1.7.09c and SHRINE version 1.25.4 are installed and operational. **Please note that SHRINE 2.0.0 is not backwards-compatible with any previous version!**
