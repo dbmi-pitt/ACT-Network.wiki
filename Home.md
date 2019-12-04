@@ -30,7 +30,7 @@ Welcome to the ACT Network wiki! This page contains all the necessary informatio
     * [Technology Listserv](https://github.com/dbmi-pitt/ACT-Network/wiki/Technology-Mailing-List)
     * [Data Steward Listserv](https://github.com/dbmi-pitt/ACT-Network/wiki/Data-Steward-Mailing-List)
 * [**Key Contacts**](https://github.com/dbmi-pitt/ACT-Network/wiki/Key-Contacts)
-* [**Knowledge Sharing**](https://github.com/adriantanasa/github-wiki-sidebar/wiki/Usage)
+* **Knowledge Sharing**-coming soon
 * [**Help**](https://github.com/dbmi-pitt/ACT-Network/wiki/Help)
 * [**Search**](https://github.com/adriantanasa/github-wiki-sidebar/wiki/Usage)
 
