@@ -1,4 +1,4 @@
-Welcome to the ACT Network wiki! This page contains all the necessary information and documentation for all sites.
+Welcome to the ACT Network wiki! This page contains all the necessary information and documentation for all active and onboarding sites.
 
 * [**ACT Informational Links**](https://github.com/dbmi-pitt/ACT-Network/wiki/ACT-Informational-Links)
 * **Resources by Network Role**
