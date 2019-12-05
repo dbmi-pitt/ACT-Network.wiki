@@ -1,4 +1,4 @@
-* [**Home**](https://github.com/dbmi-pitt/ACT-Network/wiki/Home)
+* [**Home**](https://github.com/dbmi-pitt/ACT-Network/wiki/ACT-Network-Home)
 * [**Informational Links**](https://github.com/dbmi-pitt/ACT-Network/wiki/ACT-Informational-Links)
 * **Resources by Role**
   * [Project Managers](https://github.com/dbmi-pitt/ACT-Network/wiki/Project-Managers)
