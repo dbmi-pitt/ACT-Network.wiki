@@ -4,7 +4,7 @@ The ACT Network is currently using ACT Ontology 2.0.1, which rolled out through 
 A summary overview of the changes made can be found [here](https://www.actnetwork.us/Global/FileLib/PDFs/ACT_ONTOLOGY_V2.0.1_final.pdf).
 
 ## Ontology Scripts
-**ACT Ontology Modifier Removal:** The Oracle script to remove modifiers can be found [here](https://github.com/pottmar/Ontology-Documents/blob/master/InstructionsToRemoveModifiersOracle.sql).
+**ACT Ontology Modifier Removal:** The Oracle script to remove modifiers can be found [here](https://pitt.box.com/s/zqnavsqx9j01dl2xtue9zsv4es43bh4a).
 
 ## Ontology Installation 
 All of the ontology installation files can be found in [this repository](https://github.com/pottmar/ACT-Ontology).
