@@ -1,6 +1,6 @@
 # Regulatory Workgroup Resources
 ## Regulatory Documentation
-A link to the folder containing all the regulatory documentation can be found [here](https://drive.google.com/open?id=1YlMNd-7Eo2C6Ooz_bk-Avah-VJvT71FY). This includes the following documents:
+A link to the folder containing all the regulatory documentation can be found [here](https://pitt.box.com/s/dre0xrjde8f2hpdkztkh0lix75f29muy). This includes the following documents:
 * NCATS ACT i2b2 SHRINE Repository Protocol
 * NCATS Regulatory Guidance Overview
 * NCATS Non-Human Subjects Research Activity
