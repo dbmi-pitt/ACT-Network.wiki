@@ -19,11 +19,6 @@ A monthly newsletter is sent to all ACT sites. An archive of these newsletters w
 * [**ACT Role Functions**](https://github.com/pottmar/ACT-Documents/blob/master/AppendixA_ACTFunctions.pdf)
 
 ## Meeting Minutes & Agendas
-* [11/25/19](https://github.com/dbmi-pitt/ACT-Network/blob/master/ACT_DisseminationWG_Agenda_112519.docx)
-* [11/18/19](https://github.com/dbmi-pitt/ACT-Network/blob/master/ACT_DisseminationWG_Agenda_111819.docx)
-* [11/04/19](https://github.com/dbmi-pitt/ACT-Network/blob/master/ACT_DisseminationWG_Agenda_110419.docx)
-* [10/28/19](https://github.com/dbmi-pitt/ACT-Network/blob/master/ACT_DisseminationWG_Agenda_102819.docx)
-* [10/21/19](https://github.com/dbmi-pitt/ACT-Network/blob/master/ACT_DisseminationWG_Agenda_102119.docx)
-* [10/14/19](https://github.com/dbmi-pitt/ACT-Network/blob/master/ACT_DisseminationWG_Agenda_101419.docx)
+Meeting minutes and agendas from the dissemination workgroup can be found [here](https://pitt.box.com/s/4c63c0u4g7vfekl2ebp74572pwkkc10g).
 
 
