@@ -3,6 +3,33 @@ The ACT Network is currently using ACT Ontology 2.0.1, which rolled out through 
 
 A summary overview of the changes made can be found [here](https://www.actnetwork.us/Global/FileLib/PDFs/ACT_ONTOLOGY_V2.0.1_final.pdf).
 
+### **Release Notes**
+**NEW Ontologies**
+* CPT Procedures - UMLS 2018AA (Remember only sites that have valid CPT licenses are permitted to use CPT ontology) 
+* HCPCS Procedures - UMLS 2018AA 
+* ICD10 PCS Procedures - UMLS 2018AA 
+* ICD10 CM Diagnosis - UMLS 2018AA 
+* Labs LOINC Provisional - Full LOINC tree - UMLS 2018AA LOINC V2.63 
+* Medications by Ingredient - Hybrid UMLS 2018AA RxNorm? files and RxNav? 
+
+**Updated Ontologies**
+* ICD9 Diagnosis - UMLS 2018AA modified format. Ordered by code. 
+* ICD9 Procedures - UMLS 2018AA modified format. Ordered by code. 
+* Medication by VA Class - RxNav? NDFRT and RxNorm? APIs updated to September 2018 
+* Demographics - Added Adult >= 18 and Child < 18 terms 
+
+**Unchanged**
+* ICD10/ICD9 Integrated - Curated UMLS 2015AB 
+* Visit Details 
+* Lab - Curated Approx. 300 Labs 
+
+**Other Updated Files** 
+* Schemes 
+* Table Access 
+* SHRINE Adapter Mapping 
+
+**Breakdown** (coming soon) 
+
 ## Ontology Scripts
 **ACT Ontology Modifier Removal:** The Oracle script to remove modifiers can be found [here](https://pitt.box.com/s/zqnavsqx9j01dl2xtue9zsv4es43bh4a).
 
