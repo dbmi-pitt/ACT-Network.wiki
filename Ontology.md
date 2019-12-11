@@ -47,7 +47,7 @@ Installation instructions for the current ontology can be found [here](https://p
 Outputs and work products from the Data Harmonization Workgroup can be found [here](https://github.com/dbmi-pitt/ACT-Network/wiki/Data-Harmonization-Workgroup).
 
 ## Ontology Archive
-Archived ontology documentation can be found in [this repository](https://github.com/pottmar/Ontology-Archive).
+Archived ontology documentation can be found in [this repository](https://pitt.box.com/s/puou2vkwy371gv2mfypadjplymb14gvd).
 
 ## Ontology Demo Server
 ACT ontology on [i2b2 Web Client ](http://dbmi-ncats-test01.dbmi.pitt.edu/webclient/)
