@@ -14,7 +14,7 @@ A monthly newsletter is sent to all ACT sites. An archive of these newsletters w
 
 * [**Site Pre-Production Checklist**](https://docs.google.com/spreadsheets/d/1BR8w7BscAuAqr935t7vjgEGoU2VVLYE3A3gSgtgciLc/edit#gid=517612611)
 
-* [**Site Launch tracking**](https://github.com/pottmar/ACT-Documents/blob/master/ACT%20Launch%20Tracking%2009%2003%202019.pdf)
+* [**Site Launch tracking**](https://pitt.box.com/s/4j6abl9bybkmxa9sl33rm0hpwt87ofdy)
 
 * [**ACT Role Functions**](https://github.com/pottmar/ACT-Documents/blob/master/AppendixA_ACTFunctions.pdf)
 
