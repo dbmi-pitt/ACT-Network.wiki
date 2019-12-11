@@ -21,13 +21,13 @@ Click [here](https://open.med.harvard.edu/wiki/display/SHRINE/2.0.0+Release+Note
 
 ## Support
 ### SHRINE Troubleshooting
-Click [here] (https://open.med.harvard.edu/wiki/display/SHRINE/Troubleshooting) to access the SHRINE troubleshooting page.
+Click [here](https://open.med.harvard.edu/wiki/display/SHRINE/Troubleshooting) to access the SHRINE troubleshooting page.
 
 ### SHRINE Community Support
 Click [here](https://open.med.harvard.edu/wiki/pages/viewpage.action?pageId=18677799) to access the SHRINE community and support Wiki.
 
 ### Additional Help
-Additional help resources, including the ACT Jira page, listserv, and key contacts can be found [here].
+Additional help resources, including the ACT Jira page, listserv, and key contacts can be found [here](https://github.com/dbmi-pitt/ACT-Network/wiki/Help).
 
 
 
