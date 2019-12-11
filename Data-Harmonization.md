@@ -8,10 +8,5 @@ All documents related to the ACT ontology can be found [here](https://github.com
 ## ACT Common Data Model
 The ACT Common Data Model can be found [here](https://pitt.box.com/s/nuoueqadkcuhq6oqxbg3rsmg0kcaqcyo).
 
-* **Meeting Agendas & Minutes**
-  * [11/04/19](https://github.com/pottmar/Data-Harmonization-Minutes/blob/master/ACTDataHarmonizationMinutes110419.docx)
-  * [09/09/19](https://github.com/pottmar/Data-Harmonization-Minutes/blob/master/ACTDataHarmonizationMinutes090919.docx)
-  * [06/03/19](https://github.com/pottmar/Data-Harmonization-Minutes/blob/master/ACTDataHarmonizationMinutes060319.docx)
-  * [05/06/19](https://github.com/pottmar/Data-Harmonization-Minutes/blob/master/ACTDataHarmonizationMinutes050619.docx)
-  * [04/01/19](https://github.com/pottmar/Data-Harmonization-Minutes/blob/master/ACTDataHarmonizationMinutes040119.docx)
-  * [01/07/19](https://github.com/pottmar/Data-Harmonization-Minutes/blob/master/ACT_Data_Harmonization_Minutes_010719.docx)
+## Meeting Agendas & Minutes
+All meeting minutes and agendas from the data harmonization workgroup can be found [here](https://pitt.box.com/s/0ntqorv5k7wjqc6v3x26n0ivcqs052se).
