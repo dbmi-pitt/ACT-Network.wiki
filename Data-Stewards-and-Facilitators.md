@@ -18,7 +18,7 @@ Click [here](https://www.youtube.com/watch?v=XjiX-s1MYTQ&feature=youtu.be) for t
 Example ACT use cases can be found [here](https://github.com/dbmi-pitt/ACT-Network/wiki/Use-Cases).
 
 ## Meetings
-The audio from the data steward meeting held on November 14th, 2019 can be found [here](https://drive.google.com/open?id=16v5C0bPcB8CNqpUtQ57_CjNkvytBADVU). 
+The audio from the data steward meeting held on November 14th, 2019 can be found [here](https://pitt.box.com/s/u2y85gjaby5qqdd3h17wqxo06or2wjlu). 
 
 ## Communications
 We will use the distribution list ACTfacilitatorsDS for all necessary communications. Information about the mailing list and instructions on how to join can be found [here](https://github.com/dbmi-pitt/ACT-Network/wiki/Data-Steward-Mailing-List).
