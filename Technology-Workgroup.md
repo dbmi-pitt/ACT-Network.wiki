@@ -5,7 +5,7 @@
 The ACT Network hosted a breakout session at the 2019 AMIA Conference in Washington DC. Slides from this session can be found [here](https://pitt.box.com/s/wajr694f8j052xq8w6v2b01mo1vr2ymx).
 
 ## Mailing List
-Click [here]() for instructions on how to join or search the ACT technology mailing distribution list.
+Click [here](https://github.com/dbmi-pitt/ACT-Network/wiki/Technology-Mailing-List) for instructions on how to join or search the ACT technology mailing distribution list.
 
 ## Meeting Minutes & Agendas
 * [9/9/19](https://github.com/dbmi-pitt/ACT-Network/blob/master/ACT_TechWG_Agenda090919.docx)
