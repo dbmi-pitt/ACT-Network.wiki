@@ -6,7 +6,7 @@ Click [here](https://docs.google.com/spreadsheets/d/1ZTx8K2MTO6N3P5rJ2sPnpojMg4r
 All documents related to the ACT ontology can be found [here](https://github.com/dbmi-pitt/ACT-Network/wiki/Ontology).
 
 ## ACT Common Data Model
-The ACT Common Data Model can be found [here](https://github.com/pottmar/ACT-Documents/blob/master/ACT%20Common%20Data%20Model%20version%201.7.docx).
+The ACT Common Data Model can be found [here](https://pitt.box.com/s/nuoueqadkcuhq6oqxbg3rsmg0kcaqcyo).
 
 * **Meeting Agendas & Minutes**
   * [11/04/19](https://github.com/pottmar/Data-Harmonization-Minutes/blob/master/ACTDataHarmonizationMinutes110419.docx)
