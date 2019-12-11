@@ -1,13 +1,13 @@
 # Regulatory & Governance Resources
 ## Governance Documentation
-A link to the folder containing all the governance documentation can be found [here](https://drive.google.com/open?id=1X6SEb17615u5kaQv32enBwOLvIdfQz0M). This includes the following documents:
+A link to the folder containing all the governance documentation can be found [here](https://pitt.box.com/s/3x4i4jmc6buers8sv0bwwznf8p47xlw6). This includes the following documents:
 * ACT Network Operating Procedures
 * ACT Standard Operating Procedures
 * NCATS ACT Governance 
 * ACT Terms of Query Access
 
 ## Regulatory Documentation
-A link to the folder containing all the regulatory documentation can be found [here](https://drive.google.com/open?id=1YlMNd-7Eo2C6Ooz_bk-Avah-VJvT71FY). This includes the following documents:
+A link to the folder containing all the regulatory documentation can be found [here](https://pitt.box.com/s/dre0xrjde8f2hpdkztkh0lix75f29muy). This includes the following documents:
 * NCATS ACT i2b2 SHRINE Repository Protocol
 * NCATS Regulatory Guidance Overview
 * NCATS Non-Human Subjects Research Activity
