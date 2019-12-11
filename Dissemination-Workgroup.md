@@ -16,7 +16,7 @@ A monthly newsletter is sent to all ACT sites. An archive of these newsletters w
 
 * [**Site Launch tracking**](https://pitt.box.com/s/4j6abl9bybkmxa9sl33rm0hpwt87ofdy)
 
-* [**ACT Role Functions**](https://github.com/pottmar/ACT-Documents/blob/master/AppendixA_ACTFunctions.pdf)
+* [**ACT Role Functions**](https://pitt.box.com/s/j0duab3clbe3dinzvzos2gbvi3vvzc7q)
 
 ## Meeting Minutes & Agendas
 Meeting minutes and agendas from the dissemination workgroup can be found [here](https://pitt.box.com/s/4c63c0u4g7vfekl2ebp74572pwkkc10g).
