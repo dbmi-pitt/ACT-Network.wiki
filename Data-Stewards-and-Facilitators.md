@@ -12,7 +12,7 @@ The monthly ACT Metrics collection survey is on [RedCap](https://www.ctsiredcap.
 **How is this information used?** Data collected is used for executive committee and NCATS reporting purposes, but we are evaluating how best to share this information back to participating ACT sites.
 
 ## Data Steward Training
-Click [here](https://www.youtube.com/watch?v=XjiX-s1MYTQ&feature=youtu.be) for the data steward training video. The accompanying slides can be found [here](https://drive.google.com/file/d/1J1dN60OEWrC_8e0e5lTTAHzk_6Ru_txU/view?usp=sharing).
+Click [here](https://www.youtube.com/watch?v=XjiX-s1MYTQ&feature=youtu.be) for the data steward training video. The accompanying slides can be found [here](https://pitt.box.com/s/3v4pl0fchijoanpx17fpaqt60gnuvzmu).
 
 ## Use Cases
 Example ACT use cases can be found [here](https://github.com/dbmi-pitt/ACT-Network/wiki/Use-Cases).
