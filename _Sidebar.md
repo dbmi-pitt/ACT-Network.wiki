@@ -21,7 +21,7 @@
 * [**Roadmap & Deadlines**](https://github.com/adriantanasa/github-wiki-sidebar/wiki/Roadmap)
 * [**Training and Demonstration Resources**](https://github.com/dbmi-pitt/ACT-Network/wiki/Training-and-Demonstration-Resources)
 * [**Contacts & Mailing Lists**](https://github.com/dbmi-pitt/ACT-Network/wiki/Contacts-&-Mailing-Lists)
-* [**Knowledge Sharing**](https://github.com/adriantanasa/github-wiki-sidebar/wiki/Usage)
+* [**Knowledge Sharing**](https://github.com/dbmi-pitt/ACT-Network/issues)
 * [**Help**](https://github.com/dbmi-pitt/ACT-Network/wiki/Help)
    
 
