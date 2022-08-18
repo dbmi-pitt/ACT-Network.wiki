@@ -1,10 +1,10 @@
 # Production Tier Resources
 ## Current Software Versions
-**i2b2 Version:** 1.7.09c or 1.7.11 
+**i2b2 Version:** 1.7.12A as of May 2021
 
-**SHRINE Version:** 2.0 As of October 2019 
+**SHRINE Version:** 3.0 as of May 2021 
 
-**Ontology Version:** 2.0.1 as of March 27, 2019 
+**Ontology Version:** 4.0 as of May 2021
 
 
 ## Staging Network Information 
