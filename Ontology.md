@@ -50,7 +50,7 @@ Outputs and work products from the Data Harmonization Workgroup can be found [he
 Archived ontology documentation can be found in [this repository](https://pitt.box.com/s/puou2vkwy371gv2mfypadjplymb14gvd).
 
 ## Ontology Demo Server
-ACT ontology on [i2b2 Web Client ](http://dbmi-ncats-test01.dbmi.pitt.edu/webclient/)
+ACT ontology on [i2b2 Web Client ](https://dbmi-ncats-test01.dbmi.pitt.edu/webclient/)
 
 **Username:** demo 
 **Password:** demouser 
