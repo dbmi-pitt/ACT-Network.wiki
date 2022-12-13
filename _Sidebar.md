@@ -1,6 +1,6 @@
 * [**Home**](https://github.com/dbmi-pitt/ACT-Network/wiki)
 * [**Informational Links**](https://github.com/dbmi-pitt/ACT-Network/wiki/ACT-Informational-Links)
-* [**ENACT Expectations for participants**] 
+* [**ENACT Expectations for participants**](https://github.com/dbmi-pitt/ACT-Network/wiki/ENACT---Expectations-for-participants)
 * **Resources by Role**
   * [Project Managers](https://github.com/dbmi-pitt/ACT-Network/wiki/Project-Managers)
   * [Data Stewards](https://github.com/dbmi-pitt/ACT-Network/wiki/Data-Stewards-and-Facilitators)
